@@ -25,6 +25,7 @@ Para instalar dependencias y ejecutar el proyecto, sigue el `README.md`.
 ## Preguntas de reflexion tecnica
 
 1. Que problema concreto resuelve el entorno virtual en un proyecto Python?
+RTA: 
 2. Que diferencia hay entre instalar `Flask` globalmente y hacerlo dentro de `.venv`?
 3. Por que `requirements.txt` forma parte del proyecto y no de tu maquina personal?
 4. Cuando ejecutas `python app.py`, que archivo actua como punto de entrada y por que?
