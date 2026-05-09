@@ -36,9 +36,18 @@ Todavía no hace falta trabajar con formularios, base de datos ni múltiples rut
 ## Preguntas de reflexión técnica
 
 1. ¿Qué cambia en la plantilla cuando los datos llegan desde `app.py` en lugar de estar escritos directamente en el HTML?
+RTA: La plantilla ya no contiene datos fijos, sino “huecos” que el backend llena al ejecutar la aplicación.
 2. ¿Qué ventaja tiene separar la lógica en Python de la presentación en la plantilla?
+RTA: Separa responsabilidades para que el código sea más limpio, flexible y fácil de mantener.
 3. ¿Qué pasa si una variable no se envía desde `render_template`, pero se intenta mostrar en `index.html`?
+RTA: En Flask (con Jinja), esto normalmente resulta en:
 
+La variable se renderiza como vacía o no aparece nada, o
+Se muestra Undefined si está en modo depuración, dependiendo de la configuración. Ejemplo:
+`<h1>Hola {{ nombre }}</h1>`
+Si en `app.py` no envías nombre:
+`return render_template("index.html")`
+El resultado será que nombre no tiene valor.
 ## Entregable
 
 Para dar la tarea por completa, se debe entregar:
